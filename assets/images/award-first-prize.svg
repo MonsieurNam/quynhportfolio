@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Kết quả cuộc thi Nghề tôi chọn - Nơi tôi học qua lăng kính</title>
+  <desc id="desc">Bảng kết quả phần thi nhóm, The Team - DA22QKDB đạt giải nhất.</desc>
+  <defs>
+    <linearGradient id="mint" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#7fd7bd" offset="0"/>
+      <stop stop-color="#8fe2c7" offset="0.52"/>
+      <stop stop-color="#74cfb1" offset="1"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#1b6b5a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="2048" height="1100" fill="url(#mint)"/>
+  <circle cx="910" cy="86" r="88" fill="#f6e512"/>
+  <circle cx="910" cy="74" r="58" fill="#fff"/>
+  <text x="910" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0d4f96">TRƯỜNG ĐẠI HỌC TRÀ VINH</text>
+  <text x="910" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" font-weight="900" fill="#1877bd">TVU</text>
+  <text x="910" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#6a4d00">TRƯỜNG KINH TẾ, LUẬT</text>
+  <circle cx="1166" cy="90" r="90" fill="#fff"/>
+  <circle cx="1166" cy="90" r="64" fill="#0f4b92"/>
+  <circle cx="1166" cy="90" r="42" fill="#f72f36"/>
+  <polygon points="1166,47 1178,76 1209,76 1184,94 1194,124 1166,106 1138,124 1148,94 1123,76 1154,76" fill="#ffec36"/>
+  <text x="1166" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="900" fill="#f6c21d">SEL</text>
+  <path d="M206 334 C230 206 452 180 770 170 C1113 158 1662 166 1816 286 C1873 330 1893 393 1882 490 L1830 1000 C1820 1097 1744 1086 1558 1082 L492 1040 C304 1034 214 1068 204 916 Z" fill="#eef5f9" filter="url(#softShadow)"/>
+  <path d="M260 436 C495 276 758 220 1024 226 C1284 232 1553 300 1780 436" fill="none" stroke="#b46b25" stroke-width="8" stroke-linecap="round"/>
+  <text x="1024" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="62" font-style="italic" fill="#b46b25">Cuộc thi “Nghề tôi chọn - Nơi tôi học qua lăng kính”</text>
+  <text x="1024" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="62" font-style="italic" fill="#b46b25">Kết quả phần thi nhóm</text>
+  <text x="1024" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="56" font-weight="900" fill="#33201b">Giải nhất</text>
+  <text x="1024" y="616" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" fill="#33201b">The Team - DA22QKDB</text>
+  <text x="1024" y="692" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="900" fill="#33201b">Giải nhì</text>
+  <text x="1024" y="762" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" fill="#33201b">Bèo bèo không bèo nhèo - DA20QKDTH</text>
+  <text x="1024" y="835" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="900" fill="#33201b">Giải Ba</text>
+  <text x="1024" y="904" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" fill="#33201b">F4 - DA22TCNHB</text>
+  <text x="1024" y="978" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="900" fill="#33201b">Giải Khuyến Khích</text>
+  <text x="1024" y="1042" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" fill="#33201b">Green Dream - DA20QV · Lửa Việt - DA22QV · Peekaboo - DA20KTB · Tài chính Ngân hàng 2020 - DA20TCNH</text>
+  <text x="1654" y="1010" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#33201b">BAN TỔ CHỨC</text>
+  <g transform="translate(42 874)">
+    <rect x="50" y="112" width="256" height="92" fill="#f6d238"/>
+    <rect x="72" y="42" width="212" height="88" fill="#fff36e"/>
+    <rect x="160" y="42" width="38" height="162" fill="#f7ad1f"/>
+    <path d="M178 42 C112 -14 72 18 82 56 C100 100 158 76 178 42 Z" fill="#ffe600"/>
+    <path d="M188 42 C246 -18 292 16 276 58 C256 104 210 76 188 42 Z" fill="#ffe600"/>
+  </g>
+</svg>
