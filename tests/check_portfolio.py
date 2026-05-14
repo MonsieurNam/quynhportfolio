@@ -26,6 +26,9 @@ def main() -> int:
     main = read("src/main.tsx")
     css = read("src/index.css")
     tailwind = read("tailwind.config.ts")
+    vite = read("vite.config.ts")
+    workflow = read(".github/workflows/deploy-pages.yml")
+    read("public/.nojekyll")
 
     for dependency in ("@vitejs/plugin-react", "vite", "typescript", "react", "react-dom", "gsap", "framer-motion", "hls.js", "react-router-dom", "tailwindcss-animate"):
         deps = package_json.get("dependencies", {}) | package_json.get("devDependencies", {})
@@ -46,6 +49,17 @@ def main() -> int:
         "@keyframes gradient-shift",
     ):
         assert_contains(css + tailwind + index_html, phrase, "template styling")
+
+    assert_contains(vite, 'base: "/quynhportfolio/"', "GitHub Pages base path")
+    for phrase in (
+        "actions/upload-pages-artifact@v3",
+        "actions/deploy-pages@v4",
+        "github-pages",
+        "npm ci",
+        "npm run build",
+        "path: dist",
+    ):
+        assert_contains(workflow, phrase, "GitHub Pages deployment workflow")
 
     for phrase in (
         "LoadingScreen",
